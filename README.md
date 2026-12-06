@@ -1,26 +1,30 @@
-# Gowri Abhinash
+<div align="center">
 
-**AI/ML Engineering Student · Software Developer**
-
-I build intelligent applications with a focus on local AI, knowledge retrieval and automation.
+<img src="./assets/blueprint-hero.svg" width="100%" alt="Gowri Abhinash — AI/ML engineering student and software developer">
 
 [Portfolio](https://i-am-abhinash.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/gowri-abhinash-modugumudi-a7a1aa2b) · [Repositories](https://github.com/i-am-abhinash?tab=repositories)
 
-## Selected projects
+</div>
 
-| Project | Description |
-| :--- | :--- |
-| [**ContextAI**](https://github.com/i-am-abhinash/ContextAI_V3) | Personal intelligence with semantic search, knowledge graphs and local LLMs. |
-| [**GramAI**](https://github.com/i-am-abhinash/GramAI) | Bilingual AI assistant for rural welfare information. |
-| [**ExaPro**](https://github.com/i-am-abhinash/ExaPro) | Software project analysis workspace for developers. |
-| [**JARVIS AI**](https://github.com/i-am-abhinash/JARVIS-Ai) | Personal desktop assistant and intelligent automation. |
-| [**AcaDesk**](https://github.com/i-am-abhinash/AcaDesk-Student-Risk-Prediction-System) | Machine learning for student risk prediction. |
-| [**Smart News Digest**](https://github.com/i-am-abhinash/Smart-news-Digest) | AI-powered news retrieval and summarization. |
+### Selected repositories
 
-## Technologies
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,fastapi,nodejs,electron,pytorch,mysql,sqlite,git,github&perline=12&theme=dark" alt="Python, JavaScript, TypeScript, React, FastAPI, Node.js, Electron, PyTorch, MySQL, SQLite, Git, GitHub">
+<a href="https://github.com/i-am-abhinash/ContextAI_V3"><img src="./assets/blueprint-context.svg" width="49%" alt="ContextAI"></a>
+<a href="https://github.com/i-am-abhinash/GramAI"><img src="./assets/blueprint-gram.svg" width="49%" alt="GramAI"></a>
 
-**AI & retrieval:** Ollama · spaCy · Sentence Transformers · Scikit-learn · Kuzu · LanceDB
+<a href="https://github.com/i-am-abhinash/ExaPro"><img src="./assets/blueprint-exa.svg" width="49%" alt="ExaPro"></a>
+<a href="https://github.com/i-am-abhinash/JARVIS-Ai"><img src="./assets/blueprint-jarvis.svg" width="49%" alt="JARVIS AI"></a>
 
-**Current focus:** Context-aware AI, reliable retrieval and modular software architecture.
+<a href="https://github.com/i-am-abhinash/AcaDesk-Student-Risk-Prediction-System"><img src="./assets/blueprint-aca.svg" width="49%" alt="AcaDesk"></a>
+<a href="https://github.com/i-am-abhinash/Smart-news-Digest"><img src="./assets/blueprint-news.svg" width="49%" alt="Smart News Digest"></a>
+
+</div>
+
+### Engineering
+
+<img src="./assets/blueprint-stack.svg" width="100%" alt="Python, JavaScript, TypeScript, React, FastAPI, Electron, PyTorch, spaCy, Ollama, Kuzu, LanceDB, Git">
+
+**Current focus:** Local-first AI, semantic retrieval, context-aware applications and reliable software architecture.
+
+[Development activity →](https://github.com/i-am-abhinash#contributions)
