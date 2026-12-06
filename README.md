@@ -1,250 +1,139 @@
 <div align="center">
 
-<img src="./assets/profile-banner.png" width="100%" alt="Gowri Abhinash">
+<img src="./assets/profile-banner.png" width="100%" alt="Gowri Abhinash — developer portfolio">
 
-</div>
+# Gowri Abhinash
+**AI/ML Engineering Student · Software Developer · Intelligent Systems**
 
-<br>
+Building practical AI systems that connect machine learning, knowledge retrieval, automation and thoughtful software engineering.
 
-<div align="center">
-
-## 👋 About Me
-
-I’m an AI/ML engineering student who enjoys turning ideas into
-<strong>working software systems</strong>.
-
-I build projects around <strong>AI, machine learning, intelligent automation,
-and full-stack applications</strong> — learning by experimenting,
-building, breaking, and improving.
-
-<br>
-
-<strong>AI & ML</strong>
-&nbsp; • &nbsp;
-<strong>Intelligent Systems</strong>
-&nbsp; • &nbsp;
-<strong>Automation</strong>
-&nbsp; • &nbsp;
-<strong>Software Engineering</strong>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0B1930?style=for-the-badge&logo=github&logoColor=79C0FF)](https://github.com/i-am-abhinash/Portfolio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1930?style=for-the-badge&logo=linkedin&logoColor=79C0FF)](https://www.linkedin.com/in/gowri-abhinash-modugumudi-a7a1aa2b)
+[![Repositories](https://img.shields.io/badge/Repositories-0B1930?style=for-the-badge&logo=github&logoColor=79C0FF)](https://github.com/i-am-abhinash?tab=repositories)
 
 </div>
 
 ---
 
-## 🚀 Featured Work
+## Engineering focus
 
-<div align="center">
+I am an AI/ML engineering student interested in building complete, usable software systems — from data ingestion and model integration to backend architecture and user interfaces.
+
+| Area | Interests |
+| :--- | :--- |
+| Artificial intelligence | Local LLMs, NLP, semantic retrieval, knowledge graphs, RAG |
+| Machine learning | Predictive analytics, feature engineering, model evaluation |
+| Software engineering | Modular backends, APIs, desktop and full-stack applications |
+| Intelligent automation | Context-aware assistants, event-driven systems, productivity tools |
+
+## Selected projects
 
 <table>
 <tr>
-
 <td width="50%" valign="top">
 
-### 🤖 JARVIS-Ai
+### [ContextAI](https://github.com/i-am-abhinash/ContextAI_V3)
+**Personal context intelligence workspace**
 
-**Adaptive Personal Desktop AI Assistant**
+Local-first AI system exploring knowledge graphs, semantic search, email and filesystem integration, and local language models.
 
-AI assistant exploring memory, voice interaction, context awareness,
-desktop automation, and proactive assistance.
-
-`Python` · `AI` · `Automation` · `Voice`
-
-<br>
-
-<a href="https://github.com/i-am-abhinash/JARVIS-Ai">
-View Repository →
-</a>
+`Python` · `FastAPI` · `Ollama` · `Kuzu` · `LanceDB` · `Electron`
 
 </td>
-
 <td width="50%" valign="top">
 
-### 🎓 AcaDesk-Student-Risk-Prediction-System
+### [GramAI](https://github.com/i-am-abhinash/GramAI)
+**AI-powered rural assistance system**
 
-**Student Risk Prediction System**
+Bilingual voice and text assistant designed to make government welfare information more accessible to rural citizens.
 
-Machine-learning application focused on academic analytics,
-student risk prediction, and early intervention.
+`Python` · `NLP` · `RAG` · `Speech`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [ExaPro](https://github.com/i-am-abhinash/ExaPro)
+**Software project analysis workspace**
+
+Developer-focused application for analyzing software projects and organizing analysis results.
+
+`Developer Tools` · `Code Analysis` · `React`
+
+</td>
+<td width="50%" valign="top">
+
+### [JARVIS AI](https://github.com/i-am-abhinash/JARVIS-Ai)
+**Adaptive personal desktop assistant**
+
+Exploring voice interaction, contextual memory, desktop automation and proactive assistance.
+
+`Python` · `AI` · `Automation`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [AcaDesk](https://github.com/i-am-abhinash/AcaDesk-Student-Risk-Prediction-System)
+**Student risk prediction system**
+
+Machine-learning application focused on academic analytics and early identification of student risk.
 
 `Python` · `Machine Learning` · `Scikit-learn` · `MySQL`
 
-<br>
-
-<a href="https://github.com/i-am-abhinash/AcaDesk-Student-Risk-Prediction-System">
-View Repository →
-</a>
-
 </td>
-
-</tr>
-
-<tr>
-
 <td width="50%" valign="top">
 
-### 📰 Smart-news-Digest
+### [Smart News Digest](https://github.com/i-am-abhinash/Smart-news-Digest)
+**AI-powered news intelligence**
 
-**AI-Powered News Intelligence Platform**
-
-Full-stack application for news retrieval, NLP summarization,
-categorization, and text-to-audio delivery.
+News retrieval, NLP summarization, categorization and text-to-audio delivery.
 
 `React` · `TypeScript` · `FastAPI` · `NLP`
 
-<br>
-
-<a href="https://github.com/i-am-abhinash/Smart-news-Digest">
-View Repository →
-</a>
-
 </td>
-
-<td width="50%" valign="top">
-
-### 🧠 ContextAI_V3
-
-**Context-Aware AI System**
-
-An exploration of intelligent interaction through contextual
-information and AI-driven processing.
-
-`Python` · `AI` · `Intelligent Systems`
-
-<br>
-
-<a href="https://github.com/i-am-abhinash/ContextAI_V3">
-View Repository →
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### 🧪 GramAI
-
-**AI Application**
-
-An AI-focused project exploring practical intelligent application
-development and content processing.
-
-`Python` · `AI` · `NLP`
-
-<br>
-
-<a href="https://github.com/i-am-abhinash/GramAI">
-View Repository →
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🌱 EcoLeauge
-
-**Environmental Technology Project**
-
-A technology-focused project exploring software solutions
-for environmental and sustainability challenges.
-
-`JavaScript` · `Sustainability` · `Technology`
-
-<br>
-
-<a href="https://github.com/i-am-abhinash/EcoLeauge">
-View Repository →
-</a>
-
-</td>
-
 </tr>
 </table>
 
-</div>
+[Explore all repositories →](https://github.com/i-am-abhinash?tab=repositories)
 
----
+## Technology stack
 
-## 🛠️ Technology
+| Category | Tools |
+| :--- | :--- |
+| Languages | <img src="https://skillicons.dev/icons?i=python,js,ts,html,css&theme=dark" alt="Python, JavaScript, TypeScript, HTML, CSS"> |
+| Application development | <img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,electron&theme=dark" alt="React, Node.js, FastAPI, Electron"> |
+| Data and engineering | <img src="https://skillicons.dev/icons?i=mysql,sqlite,pytorch,git,github&theme=dark" alt="MySQL, SQLite, PyTorch, Git, GitHub"> |
+| AI and retrieval | spaCy · Sentence Transformers · Scikit-learn · Ollama · Kuzu · LanceDB |
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css,react,nodejs,fastapi,mysql,git,github" alt="Technology Stack">
-
-</div>
-
-<br>
-
-<div align="center">
-
-**AI / ML** · **Generative AI** · **NLP** · **Automation** ·
-**Full-Stack Development** · **Software Engineering**
-
-</div>
-
----
-
-## 🧠 Current Focus
+## GitHub activity
 
 <div align="center">
-
-**AI / ML**
-&nbsp; → &nbsp;
-**Generative AI**
-&nbsp; → &nbsp;
-**AI Agents**
-&nbsp; → &nbsp;
-**Intelligent Systems**
-&nbsp; → &nbsp;
-**Automation**
-&nbsp; → &nbsp;
-**Full-Stack AI**
-
-</div>
-
-<br>
-
-I’m focused on turning AI capabilities into
-<strong>complete, usable software systems</strong>
-rather than isolated experiments.
-
----
-
-## 💡 How I Build
-
-<div align="center">
-
-### Learn → Build → Break → Improve → Repeat
-
-<br>
-
-I learn primarily by building projects, experimenting with ideas,
-solving problems, and improving systems through iteration.
-
-</div>
-
----
-
-<div align="center">
-
-## 📌 Explore My Work
-
-<br>
-
-<a href="https://github.com/i-am-abhinash?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-181717?style=for-the-badge&logo=github" alt="Explore repositories">
-</a>
-
-<br><br>
-
 <a href="https://github.com/i-am-abhinash">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github" alt="GitHub">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=i-am-abhinash&show_icons=true&hide_border=true&bg_color=0D1626&title_color=79C0FF&text_color=C9D1D9&icon_color=58A6FF" alt="GitHub statistics">
+</a>
+<a href="https://github.com/i-am-abhinash?tab=repositories">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=i-am-abhinash&layout=compact&hide_border=true&bg_color=0D1626&title_color=79C0FF&text_color=C9D1D9" alt="Repository language statistics">
 </a>
 
-<br><br>
+<img width="98%" src="https://streak-stats.demolab.com?user=i-am-abhinash&hide_border=true&background=0D1626&ring=58A6FF&fire=79C0FF&currStreakLabel=79C0FF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="Contribution streak">
 
-### Building intelligent systems, one project at a time. 🚀
+</div>
+
+## Currently exploring
+
+- Grounded AI responses and reliable knowledge retrieval
+- Context-aware personal intelligence and local-first AI
+- Safer automation, modular architecture and application reliability
+
+---
+
+<div align="center">
+
+**Build with purpose. Learn through experimentation. Improve through iteration.**
+
+[GitHub](https://github.com/i-am-abhinash) · [LinkedIn](https://www.linkedin.com/in/gowri-abhinash-modugumudi-a7a1aa2b) · [Portfolio repository](https://github.com/i-am-abhinash/Portfolio)
 
 </div>
