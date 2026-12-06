@@ -2,7 +2,10 @@
 
 <img src="./assets/blueprint-hero.svg" width="100%" alt="Gowri Abhinash — AI/ML engineering student and software developer">
 
-[Portfolio](https://i-am-abhinash.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/gowri-abhinash-modugumudi-a7a1aa2b) · [Repositories](https://github.com/i-am-abhinash?tab=repositories)
+<a href="https://i-am-abhinash.github.io/Developer-Profile/"><img src="./assets/blueprint-link-dashboard.svg" alt="Developer Profile"></a>
+<a href="https://i-am-abhinash.github.io/Portfolio/"><img src="./assets/blueprint-link-portfolio.svg" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/gowri-abhinash-modugumudi-a7a1aa2b"><img src="./assets/blueprint-link-linkedin.svg" alt="LinkedIn"></a>
+<a href="https://github.com/i-am-abhinash?tab=repositories"><img src="./assets/blueprint-link-repos.svg" alt="Repositories"></a>
 
 </div>
 
@@ -27,4 +30,4 @@
 
 **Current focus:** Local-first AI, semantic retrieval, context-aware applications and reliable software architecture.
 
-[Development activity →](https://github.com/i-am-abhinash#contributions)
+<a href="https://github.com/i-am-abhinash#contributions"><img src="./assets/blueprint-link-activity.svg" alt="Development activity"></a>
